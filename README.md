@@ -8,6 +8,14 @@ The project uses 682 geographic hexagons to compare environmental conditions and
 
 An interactive dashboard allows users to explore canopy coverage, modeled heat measurements, land-cover characteristics, and preliminary screening categories.
 
+## Live Interactive Dashboard
+
+Explore the Boston Tree Canopy and Urban Heat Analysis Dashboard:
+
+**[Click Here to View the Live Dashboard](https://prasanthi55.github.io/Boston-tree-canopy-dashboard/)**
+
+The dashboard provides interactive charts, canopy coverage comparisons, modeled heat analysis, environmental screening categories, and hexagon-level data exploration.
+
 ## Project Objectives
 
 - Analyze changes in Boston's tree canopy between 2014–2019 and 2019–2024.
